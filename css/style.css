@@ -1,0 +1,11 @@
+/* linea de comentario en css */
+/* mediante CLASS */
+
+.black{
+    color: black;
+}
+
+/* mediante ID */
+#pink {
+    color: blue;
+}

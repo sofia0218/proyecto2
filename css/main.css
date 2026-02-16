@@ -1,0 +1,48 @@
+/* box-model */
+/* margin-padding */
+
+/* estilos de main */
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+main .textos{
+    text-align: center;
+
+}
+main .textos h1 span {
+    display: block;
+    }
+/* estilos mobile */
+
+/* estilos header */
+header{
+    background-color: #2b2b2b;
+    display: flex;
+    justify-content:center;
+    align-items:center;
+    }
+header nav ul { 
+    list-style-type: none;
+    display: flex;
+    gap: 1.2rem;
+    color: whitesmoke;
+
+ }
+
+ /* estilos de main */
+ main{
+     display: grid;
+
+
+
+    }
+
+  /* footer */
+  footer {
+    text-align: center;
+    color: whitesmoke;
+   }
+
+    
